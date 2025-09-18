@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Employees>
+    <Employee id="1">
+        <FirstName>Иван</FirstName>
+        <LastName>Иванов</LastName>
+        <Age>30</Age>
+        <Salary>50000.0</Salary>
+    </Employee>
+    <Employee id="2">
+        <FirstName>Пётр</FirstName>
+        <LastName>Петров</LastName>
+        <Age>40</Age>
+        <Salary>70000.0</Salary>
+    </Employee>
+    <Employee id="3">
+        <FirstName>Андрей</FirstName>
+        <LastName>Кассаев</LastName>
+        <Age>31</Age>
+        <Salary>62000.0</Salary>
+    </Employee>
+</Employees>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Students xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="Students.xsd">
+        
+    <Student id="1">
+                
+        <FirstName>Иван</FirstName>
+                
+        <LastName>Иванов</LastName>
+                
+        <Group>CS101</Group>
+                
+        <Grade>4.5</Grade>
+            
+    </Student>
+    
+    <Student id="999">
+        <FirstName>Андрей</FirstName>
+        <LastName>Кассаев</LastName>
+        <Group>CS102</Group>
+        <Grade>5.0</Grade>
+    </Student>
+</Students>
